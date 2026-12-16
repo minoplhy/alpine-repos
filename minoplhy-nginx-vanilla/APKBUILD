@@ -1,7 +1,7 @@
 # Contributor: Minoplhy <c@3qx.nl>
 maintainer="Minoplhy <c@3qx.nl>"
 pkgname=minoplhy-nginx-vanilla
-pkgver=1.31.10
+pkgver=1.31.11
 pkgrel=0
 pkgdesc="Nginx"
 url="https://github.com/nginx/nginx"
@@ -66,7 +66,7 @@ package() {
 }
 
 sha512sums="
-8a04b957963001805cd745dbf08ec811bb7af8749600b6e9ea2514bb7aac90a7d3cd43762d11d5dc680ce00c5b7493b3e7f559a1945968c3b025848801baa19f  nginx-1.31.10.tar.gz
+a01a1b4525d97de17acce41121979bb2c989ef32d4739b129012f61f3d750c5bbb2adb42bb91f0ceddf2186264221040a66993725b65f388d869df71bbf043b1  nginx-1.31.11.tar.gz
 504cb5e1636afdc326e02ab734d9a800c3fe3a0ebee19e2f2da999bc54d464065964ee2ee6d54b9e36a556a2451eb5d5c84fb48ec2e7055ac000a94cb9f1b381  nginx-build.sh
 6f696579f2c3958d9d9c0c23e9e69e51344851aa15d29f4983a4d2feb493ac950fd6150f4a3cddc96a125261ae3cb69545fdb46218e8ab085c6c894b17b4a9a4  nginx.initd
 "
